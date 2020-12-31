@@ -1,4 +1,3 @@
 This is
 a
-custom
-sidebar
+[sidebar](links work here?)
